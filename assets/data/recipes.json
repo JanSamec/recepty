@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Špagety Carbonara",
+    "category": "Těstoviny",
+    "time": 25,
+    "servings": 2,
+    "image": "assets/images/img1.jpg",
+    "ingredients": [
+      {"name": "Špagety", "amount": 200, "unit": "g"},
+      {"name": "Vejce", "amount": 2, "unit": "pcs"},
+      {"name": "Pancetta", "amount": 80, "unit": "g"},
+      {"name": "Parmezán", "amount": 50, "unit": "g"},
+      {"name": "Sůl", "amount": 1, "unit": "pinch"}
+    ],
+    "steps": [
+      "Uvařte špagety v osolené vodě.",
+      "Na pánvi osmažte pancettu.",
+      "Smíchejte vejce s parmezánem.",
+      "Smíchejte vše dohromady bez přímého ohřevu."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Kuřecí salát",
+    "category": "Saláty",
+    "time": 15,
+    "servings": 1,
+    "image": "assets/images/img2.jpg",
+    "ingredients": [
+      {"name": "Kuřecí prsa", "amount": 120, "unit": "g"},
+      {"name": "Salát", "amount": 50, "unit": "g"},
+      {"name": "Rajče", "amount": 1, "unit": "pcs"},
+      {"name": "Olivový olej", "amount": 1, "unit": "tbsp"}
+    ],
+    "steps": [
+      "Opečte kuřecí prsa a nakrájejte na plátky.",
+      "Nakrájejte zeleninu.",
+      "Promíchejte se salátem a olejem."
+    ]
+  }
+]
